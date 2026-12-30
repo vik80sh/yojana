@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://vik80sh.github.io/yojana/sitemap.xml
